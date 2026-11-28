@@ -6,6 +6,8 @@ public class Unit : MonoBehaviour
 
     private Vector3 targetPosition;
 
+    [SerializeField]private Animator unitAnimator;
+
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -17,12 +19,19 @@ public class Unit : MonoBehaviour
     void Update()
     {
 
-        float stoppingDistance = .1f;
+
+        
+        float stoppingDistance = .1f;   
         if (Vector3.Distance(transform.position, targetPosition) >stoppingDistance)
         {
              Vector3 moveDir =(targetPosition -transform.position).normalized;
             float moveSpeed =4f;
             transform.position+=moveDir*moveSpeed*Time.deltaTime;
+            unitAnimator.SetBool("iswalking",true);
+        }
+        else
+        {
+            unitAnimator.SetBool("iswalking",false);
         }
        
         if (Input.GetMouseButtonDown(0))
