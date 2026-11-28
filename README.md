@@ -1,4 +1,4 @@
-⚔️ Turn-Based Strategy — Unity
+Turn-Based Strategy — Unity
 
 A Unity turn-based strategy game developed following the course
 Unity Turn-Based Strategy Game: Intermediate C# Coding by Code Monkey.
