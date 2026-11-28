@@ -5,6 +5,8 @@ public class Unit : MonoBehaviour
 {
 
     private Vector3 targetPosition;
+
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -23,9 +25,9 @@ public class Unit : MonoBehaviour
             transform.position+=moveDir*moveSpeed*Time.deltaTime;
         }
        
-        if (Input.GetKeyDown(KeyCode.T))
+        if (Input.GetMouseButtonDown(0))
         {
-            MoveUnit(new Vector3(4,0,4)); 
+            MoveUnit(MouseToWorld.GetPosition()); 
         }
     }
 
