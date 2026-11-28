@@ -1,0 +1,37 @@
+//using System.Numerics;
+using UnityEngine;
+
+public class Unit : MonoBehaviour
+{
+
+    private Vector3 targetPosition;
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+
+        float stoppingDistance = .1f;
+        if (Vector3.Distance(transform.position, targetPosition) >stoppingDistance)
+        {
+             Vector3 moveDir =(targetPosition -transform.position).normalized;
+            float moveSpeed =4f;
+            transform.position+=moveDir*moveSpeed*Time.deltaTime;
+        }
+       
+        if (Input.GetKeyDown(KeyCode.T))
+        {
+            MoveUnit(new Vector3(4,0,4)); 
+        }
+    }
+
+    private void MoveUnit(Vector3 targetPosition)
+    {
+            this.targetPosition = targetPosition;
+
+    }
+}
