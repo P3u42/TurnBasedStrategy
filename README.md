@@ -14,17 +14,21 @@ The project serves as a structured study of intermediate Unity and C# patterns a
 This project implements a turn-based tactical game where units move across a grid and engage in combat. The codebase emphasizes clean architecture using the Action System pattern, event-driven communication, and grid-based spatial logic.
 
 ✅ Current Progress
+
 🗂️ Grid System
 Logical grid representation with GridSystem<TGridObject>
 World-to-grid and grid-to-world coordinate conversion
 Visual debug overlay for grid cells
+
 🚶 Unit Movement
 Units snap and move between valid grid positions
 MoveAction implemented as the first entry in the Action System
 Input detection for cell selection via raycasting
 Movement range validation (walkable cells only)
 Walk animation integrated with movement logic
+
 🗺️ Roadmap — Upcoming Course Steps
+
 #	Feature	Status
 1	Grid System & Unit Movement	✅ Done
 2	Action System (base architecture)	🔄 In progress
@@ -40,7 +44,9 @@ Walk animation integrated with movement logic
 12	Camera system (Cinemachine)	⏳ Pending
 13	Audio	⏳ Pending
 14	Level polish & final build	⏳ Pending
+
 🛠️ Tech Stack
+
 Tool	Description
 Engine	Unity 2022.3 LTS (C#)
 Rendering	Universal Render Pipeline (URP)
