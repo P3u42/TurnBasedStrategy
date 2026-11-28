@@ -1,5 +1,5 @@
 ⚔️ Turn-Based Strategy — Unity
-<img width="800" height="450" alt="Moving" src="https://github.com/user-attachments/assets/0b8ffc9b-3a56-4c72-a533-10e2d4def274" />
+
 A Unity turn-based strategy game developed following the course
 Unity Turn-Based Strategy Game: Intermediate C# Coding by Code Monkey.
 
@@ -8,7 +8,7 @@ The project serves as a structured study of intermediate Unity and C# patterns a
 📋 About
 
 
-
+<img width="800" height="450" alt="Moving" src="https://github.com/user-attachments/assets/0b8ffc9b-3a56-4c72-a533-10e2d4def274" />
 This project implements a turn-based tactical game where units move across a grid and engage in combat. The codebase emphasizes clean architecture using the Action System pattern, event-driven communication, and grid-based spatial logic.
 
 ✅ Current Progress
