@@ -16,10 +16,7 @@ This project implements a turn-based tactical game where units move across a gri
 
 ✅ Current Progress
 
-🗂️ Grid System
-Logical grid representation with GridSystem<TGridObject>
-World-to-grid and grid-to-world coordinate conversion
-Visual debug overlay for grid cells
+
 
 🚶 Unit Movement
 Units snap and move between valid grid positions
