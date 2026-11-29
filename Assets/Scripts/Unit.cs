@@ -5,10 +5,14 @@ public class Unit : MonoBehaviour
 {
 
     private Vector3 targetPosition;
+    [SerializeField]float rotationSpeed =10f;
 
     [SerializeField]private Animator unitAnimator;
 
-    
+     private void Awake() 
+    {
+        targetPosition =transform.position;
+    }
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -27,20 +31,20 @@ public class Unit : MonoBehaviour
              Vector3 moveDir =(targetPosition -transform.position).normalized;
             float moveSpeed =4f;
             transform.position+=moveDir*moveSpeed*Time.deltaTime;
-            unitAnimator.SetBool("iswalking",true);
+
+            
+            transform.forward =Vector3.Lerp(transform.forward,moveDir,Time.deltaTime *rotationSpeed);
+            unitAnimator.SetBool("Iswalking",true);
         }
         else
         {
-            unitAnimator.SetBool("iswalking",false);
+            unitAnimator.SetBool("Iswalking",false);
         }
        
-        if (Input.GetMouseButtonDown(0))
-        {
-            MoveUnit(MouseToWorld.GetPosition()); 
-        }
+        
     }
 
-    private void MoveUnit(Vector3 targetPosition)
+    public void MoveUnit(Vector3 targetPosition)
     {
             this.targetPosition = targetPosition;
 
