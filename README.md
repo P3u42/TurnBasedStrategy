@@ -31,21 +31,37 @@ Walk animation integrated with movement logic
 🗺️ Roadmap — Upcoming Course Steps
 
 #	Feature	Status
+
 1	 Unit Movement	✅ Done
+
 2 Movement Animation ✅ Done
+
 4	Action System (base architecture)	🔄 In progress
+
 5	Spin Action (second action example)	⏳ Pending
+
 6	Enemy Units & AI	⏳ Pending
+
 5	Turn System	⏳ Pending
+
 7	Shoot Action & Combat	⏳ Pending
+
 8	A* Pathfinding	⏳ Pending
+
 9	Destructible objects	⏳ Pending
+
 10	Grenade & Sword Actions	⏳ Pending
+
 11	Animations & VFX	⏳ Pending
+
 12	UI / HUD	⏳ Pending
+
 13	Camera system (Cinemachine)	⏳ Pending
+
 14	Audio	⏳ Pending
+
 15	Level polish & final build	⏳ Pending
+
 
 🛠️ Tech Stack
 
