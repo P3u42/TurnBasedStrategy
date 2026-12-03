@@ -8,7 +8,8 @@ The project serves as a structured study of intermediate Unity and C# patterns a
 📋 About
 
 
-<img width="800" height="423" alt="TurnBasedStrategyGif" src="https://github.com/user-attachments/assets/e35decb5-4097-4d47-b0b5-bec3e7d3a928" />
+<img width="800" height="423" alt="GifGridSystem" src="https://github.com/user-attachments/assets/086a8289-63b1-446e-9ee6-890b4ceef0e6" />
+
 
 
 
