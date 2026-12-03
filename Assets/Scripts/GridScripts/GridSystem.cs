@@ -46,6 +46,15 @@ public class GridSystem
         );
     }
 
+    public GridPosition GetClampedGridPosition(Vector3 worldPosition)
+    {
+        GridPosition gridPosition = GetGridPosition(worldPosition);
+        return new GridPosition(
+            Mathf.Clamp(gridPosition.x, 0, width - 1),
+            Mathf.Clamp(gridPosition.z, 0, height - 1)
+        );
+    }
+
     public void CreateDebugObjects(Transform debugPrefab)
     {
 
@@ -64,6 +73,11 @@ debugTransform.GetComponent<GridDebugObject>()
             }
         }
         
+    }
+
+    public GridObject GetGridObject(GridPosition gridPosition)
+    {
+        return gridObjectsArray[gridPosition.x,gridPosition.z];
     }
     
 

@@ -6,6 +6,7 @@ public class Unit : MonoBehaviour
 
     private Vector3 targetPosition;
     [SerializeField]float rotationSpeed =10f;
+    private GridPosition gridPosition;
 
     [SerializeField]private Animator unitAnimator;
 
@@ -16,7 +17,13 @@ public class Unit : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+       gridPosition = levelGrid.Instance.GetClampedGridPosition(transform.position);
+        Vector3 snappedPosition = levelGrid.Instance.GetWorldPosition(gridPosition);
+        snappedPosition.y = transform.position.y;
+        transform.position = snappedPosition;
+        targetPosition = snappedPosition;
+
+        levelGrid.Instance.AddUnitAtGridPosition(gridPosition,this);
     }
 
     // Update is called once per frame
@@ -39,6 +46,13 @@ public class Unit : MonoBehaviour
         else
         {
             unitAnimator.SetBool("Iswalking",false);
+        }
+
+        GridPosition  newGridPosition = levelGrid.Instance.GetClampedGridPosition(transform.position);
+        if(newGridPosition != gridPosition)
+        {
+            levelGrid.Instance.UnitMovedGridPosition(this,gridPosition,newGridPosition);
+            gridPosition =newGridPosition;
         }
        
         

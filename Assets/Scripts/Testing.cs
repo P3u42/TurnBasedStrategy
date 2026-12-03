@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class Testing : MonoBehaviour
 {
+  /*
       private GridSystem gridSystem;
       [SerializeField]private Transform gridDebugObjectPrefab;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -18,4 +19,6 @@ public class Testing : MonoBehaviour
     {
        Debug.Log(gridSystem.GetGridPosition(MouseToWorld.GetPosition())); 
     }
+    */
+    
 }
