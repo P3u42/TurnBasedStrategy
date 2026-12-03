@@ -37,7 +37,7 @@ Walk animation integrated with movement logic
 
 5	Spin Action (second action example)	⏳ Pending
 
-6	Enemy Units & AI	⏳ Pending
+6	Grid System ✅ Done
 
 5	Turn System	⏳ Pending
 
